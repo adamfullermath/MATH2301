@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet>
+  <title>Quiz 8</title>
+
+  <introduction>
+    <p>
+      <alert>Answer all questions. Show your work.</alert>
+        Clearly write your first and last name on the top of the page.
+    </p>
+  </introduction>
+
+  <page>
+    <exercise>
+        <introduction>
+            <p>
+                <image  width="50%">
+                    <sageplot label="quiz8">
+                        f(x) = (x-2)*(x-5)+3
+                        a = plot(f, (2,6), gridlines=[(1,2,3,4,5,6,7),(1,2,3,4,5,6,7)])
+                        a.set_axes_range(-0.5,7,-0.5,8)
+                        a
+                    </sageplot>
+                </image>
+            </p>
+        </introduction>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    By reading values from the given graph of <m>f</m>, use the <em>left</em> Riemann sum with four rectangles to estimated the area under the curve <m>y=f(x)</m> with <m>x</m> between 2 and 6.
+                </p>
+            </statement>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    By reading values from the given graph of <m>f</m>, use the <em>right</em> Riemann sum with four rectangles to estimated the area under the curve <m>y=f(x)</m> with <m>x</m> between 2 and 6.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise>
+        <introduction>
+            <p>
+                <image  width="50%">
+                    <sageplot label="quiz8_2">
+                        f(x) = (x-2)^2*(x-5)+3
+                        a = plot(f, (2,5), gridlines=[(0.5,1,1.5,2,2.5,3,3.5,4,4.5,5),(-1,-0.5,0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5)])
+                        a.set_axes_range(-0.5,6,-1.5,4)
+                        a
+                    </sageplot>
+                </image>
+            </p>
+        </introduction>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    By reading values from the given graph of <m>f</m>, use the <em>left</em> Riemann sum with three rectangles to estimated <m>\int_2^5 f(x)\,dx</m>.
+                </p>
+            </statement>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    By reading values from the given graph of <m>f</m>, use the <em>midpoint</em> Riemann sum with three rectangles to estimated <m>\int_2^5 f(x)\,dx</m>.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+  </page>
+</worksheet>

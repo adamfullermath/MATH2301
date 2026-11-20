@@ -29,6 +29,7 @@
             <xi:include href="./recitations/recitation10.ptx"/>
             <xi:include href="./recitations/recitation11.ptx"/>
             <xi:include href="./recitations/recitation12.ptx"/>
+            <xi:include href="./recitations/recitation13.ptx"/>
       </chapter>
 
       <chapter>
@@ -40,13 +41,15 @@
           <xi:include href="./quizzes/quiz05.ptx"/>
           <xi:include href="./quizzes/quiz06.ptx"/>
           <xi:include href="./quizzes/quiz07.ptx"/>
-
+          <!-- <xi:include href="./quizzes/quiz08.ptx"/> -->
+          
       </chapter>
 
       <chapter>
         <title>Midterm Exams</title>
           <xi:include href="./exams/midterm01.ptx"/>
           <xi:include href="./exams/midterm02.ptx"/>
+          <xi:include href="./exams/midterm03.ptx"/>
         
       </chapter>
       

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet>
+  <title>Recitation 13</title>
+
+  <introduction>
+    <p>
+      <alert>Instructions: Clearly write first and last names of each member on the top of the pages.</alert>
+      You must use calculus and show all details clearly. No credit for just guessing values.
+    </p>
+
+  </introduction>
+
+  <page>
+    <exercise>
+    <task>
+        <statement>
+            <p>
+                Estimate the area under the graph of <m>f(x) = \cos(x)</m> from <m>x=0</m> to <m>x = \pi/2</m> using three approximating rectangles and right endpoints (right Riemann sums). (Get an exact answer in symbols first, and then get a decimal approximation, to two decimal places.) Sketch the graph and the rectangles. Is your estimate an underestimate or an overestimate?        
+            </p>
+        </statement>
+    </task>
+
+        <task>
+        <statement>
+            <p>
+                Repeat part (a) using left endpoints.
+            </p>
+        </statement>
+    </task>
+    </exercise>
+    </page>
+    <page>
+    <exercise>
+    <task>
+        <statement>
+            <p>
+                Estimate the area under the graph of <m>f(x) = \sqrt{x}</m> from <m>x=0</m> to <m>x = 4</m> using four approximating rectangles and right endpoints (right Riemann sums). (Get an exact answer in symbols first, and then get a decimal approximation, to two decimal places.) Sketch the graph and the rectangles. Is your estimate an underestimate or an overestimate?        
+            </p>
+        </statement>
+    </task>
+
+        <task workspace="3in">
+        <statement>
+            <p>
+                Repeat part (a) using left endpoints.
+            </p>
+        </statement>
+    </task>
+    </exercise>
+
+    <exercise workspace="2in">
+        <statement>
+            <p>
+                Estimate the area under the graph of  <m>f(x) = x^2 +1</m> from <m>x=-1</m> to <m>x = 2</m> using three approximating rectangles and midpoints. Sketch the graph and the rectangles.
+            </p>
+        </statement>
+    </exercise>
+  </page>
+</worksheet>

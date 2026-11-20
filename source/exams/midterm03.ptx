@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet>
+  <title>Midterm 3</title>
+
+  <!-- <introduction>
+    <p>
+      <alert>Instructions: Clearly write first and last names of each member on the top of the pages.</alert>
+    </p>
+
+  </introduction> -->
+
+  <page>
+        <p>
+            Clearly write first and last names of each member on the top of this page.
+        </p>
+        <p>
+            This is a closed book exam.
+            <ul>
+                <li>
+                    No notes or books allowed;
+                </li>
+                <li>
+                    No calculators or electronics allowed.
+                </li>
+            </ul>
+            Show your work throughout.
+        </p>
+
+        <p>
+            If a limit does not exist in a limit question, write <em>DNE</em>. Note that <m>\infty</m> and <m>-\infty</m> can be possible answers to limit questions.
+        </p>
+
+        <p>
+            <ol marker="1.">
+                <li><fillin characters="2" />/ 6</li>
+                <li><fillin characters="2" />/ 4</li>
+                <li><fillin characters="2" />/ 6</li>
+                <li><fillin characters="2" />/ 4</li>
+                <li><fillin characters="2" />/ 4</li>
+                <li><fillin characters="2" />/ 6</li>
+                <li><fillin characters="2" />/ 8</li>
+                <li><fillin characters="2" />/ 5</li>
+            </ol>
+        </p>
+  </page>
+  
+  <page></page>
+    
+  <page>
+
+     <exercise>
+        <introduction>
+            <p>
+                Calculate the following limits.
+            </p>
+        </introduction>
+
+        <task workspace="0.75in">
+            <statement>
+                <p>
+                    <m>\lim_{x\rightarrow 1}\frac{x^2-1}{x-1}.</m>
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    Note that <m>\frac{x^2-1}{x-1}</m> is not defined at <m>x=1</m>, so we cannot simply plug in <m>x=1</m>.
+                    Note that <m>x^2-1= (x-1)(x+1)</m>.
+                    Thus, if <m>x\neq 1</m>,
+                    <md>
+                        \frac{x^2-1}{x-1}= \frac{(x-1)(x+1)}{x-1}=x+1.
+                    </md>
+                    Hence,
+                    <md>
+                        \lim_{x\rightarrow 1}\frac{x^2-1}{x-1} = \lim_{x\rightarrow 1}(x+1)=1+1 =2.
+                    </md>
+                </p>
+            </solution>
+
+            <solution>
+                <p>
+                    Since <m>\lim_{x\rightarrow 1}x^2-1 = 0</m> and <m>\lim_{x\rightarrow 1}x-1=0</m>, we can also answer this question using L'Hospital's rule.
+                    Proceeding, we have
+                    <md>
+                    <mrow>  \lim_{x\rightarrow 1}\frac{x^2-1}{x-1} \amp \overset{\text{L'Hospital}}{=} \lim_{x\rightarrow 1}\frac{\frac{d}{dx}(x^2-1)}{\frac{d}{dx}(x-1)}  </mrow>
+                    <mrow> \amp = \lim_{x\rightarrow 1}\frac{2x}{1} = 2. </mrow>
+                    </md>
+                    
+                </p>
+            </solution>
+        </task>
+
+        <task workspace="0.75in">
+            <statement>
+                <p>
+                    <m>\lim_{x\rightarrow 0}x^2 \sin\left(\frac{1}{x}\right).</m>
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    Note <m>-1\leq \sin(1/x)\leq 1</m> for all <m>x \neq 0</m>.
+                    Multiplying across by <m>x^2</m> (which is never negative), we have
+                    <md>
+                        -x^2 \leq x^2 \sin(1/x) \leq x^2.
+                    </md>
+                    Since <m>\lim_{x\rightarrow 0} x^2 = 0 = \lim_{x\rightarrow 0} -x^2</m>, it follows by the <em>Squeeze theorem</em> that
+                    <md>
+                        \lim_{x\rightarrow 0}x^2 \sin(1/x) = 0.
+                    </md>
+
+                </p>
+            </solution>
+        </task>
+
+        <task workspace="0.75in">
+            <statement>
+                <p>
+
+                    <m>\lim_{x \rightarrow 3} \frac{x^2-9}{x^2-3x}</m>
+
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    Note <m>(3)^2-9 = 0</m> and <m>3^2-3(3)=0</m>, so this is an indeterminate form.
+                    We can thus apply L'Hospital's rule.
+                    <md>
+                        <mrow> \lim_{x \rightarrow 3} \frac{x^2-9}{x^2-3x} \amp \overset{\text{L'Hospital}}{=} \lim_{x \rightarrow 3} \frac{\frac{d}{dx}(x^2-9)}{\frac{d}{dx}(x^2-3x)} </mrow>
+                        <mrow> \amp = \lim_{x \rightarrow 3} \frac{2x}{2x-3}= \frac{6}{3} = 2.</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
+
+            <solution>
+                <p>
+                    An alternative solution is to note that <m>x^2-9 = (x-3)(x+3)</m> and <m>x^2-3x=x(x-3)</m>.
+                    Thus,
+                    <md>
+                        \frac{x^2-9}{x^2-3x} = \frac{(x-3)(x+3)}{x(x-3)} = \frac{x+3}{x}.
+                    </md>
+                    Hence
+                    <md>
+                        \lim_{x \rightarrow 3} \frac{x^2-9}{x^2-3x} = lim_{x \rightarrow 3} \frac{x+3}{x} = \frac{6}{3}=2.
+                    </md>
+                    
+                </p>
+            </solution>
+
+        </task>
+    </exercise>
+
+    
+    
+    <exercise workspace="2in">
+        <statement>
+            <p>
+                The radius of a sphere is increasing at a rate of 4 mm/s. How fast is the volume increasing when the diameter is 10 mm?
+            </p>
+            <p>
+                Recall, the volume <m>V</m> of a sphere of radius <m>r</m> is given by <m>V=\frac{4}{3}\pi r^3</m> mm<m>^3</m>.
+            </p>
+        </statement>
+
+        <solution>
+            <p>
+                The rate of change of the volume with respect to time <m>t</m> is
+                <md>
+                    \frac{dV}{dt} = \frac{4}{3}\pi 3 r^2 \frac{dr}{dt} = 4\pi r^2 \frac{dr}{dt}.
+                </md>
+                We are told that <m>\frac{dr}{dt} = 4</m>.
+                Thus
+                <md>
+                    \frac{dV}{dt} = 16 \pi r^2.
+                </md>
+                When the diameter is <m>10</m>mm, the radius <m>r = 5</m>. 
+                Hence, when the diameter is <m>10</m>, the rate of change of the volume is 
+                <md>
+                    \frac{dV}{dt} = 16 \pi 5^2 = 400\pi \text{mm}^3\text{/sec}.
+                </md>
+                
+            </p>
+        </solution>
+    </exercise>
+
+    </page>
+    <page>
+    <exercise>
+        <introduction>
+            <p>
+                Give the derivative of the each of the following.
+            </p>
+        </introduction>
+
+        <task  workspace="0.75">
+            <statement>
+                <p>
+                    <m>f(x) = \sin(x^2)</m>
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    To find the derivative, we will use the chain rule.
+                    <md>
+                        f'(x)=\cos(x^2) (2x) = 2x\cos(x^2).
+                    </md>
+                    
+                </p>
+            </solution>
+        </task>
+
+        <task  workspace="0.75">
+            <statement>
+                <p>
+                    <m>g(x) = 5\sqrt{x}(x^2 + x)</m>
+                </p>
+            </statement>
+            
+            <solution>
+                <p>
+                    We can rewrite <m>g(x)</m> as
+                    <md>
+                        g(x) = 5 (x^{5/2} + x^{3/2}).
+                    </md>
+                    Thus
+                    <md>
+                        g'(x) = 5 \left(\frac{5}{2}x^{3/2} + \frac{3}{2}x^{1/2}\right).
+                    </md>
+                </p>
+            </solution>
+
+            <solution>
+                <p>
+                    We can also answer this question using the product rule.
+                    <md>
+                        <mrow>g'(x) \amp =5\left(\sqrt{x}(2x+1) + \frac{1}{2\sqrt{x}}(x^2 +x)\right) </mrow>
+                        <mrow> \amp = 5 \left(\frac{5}{2}x^{3/2} + \frac{3}{2}x^{1/2}\right). </mrow>
+                    </md>
+                    
+                </p>
+            </solution>
+        </task>
+
+
+
+        <task workspace="0.5">
+            <statement>
+                <p>
+                    <m>y = \ln(x^2 - 6x + 1)</m>
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    Note that, <m>\frac{d}{dx}(\ln(x))=\frac{1}{x}</m>, and <m>\frac{d}{dx}(x^2-6x+1) = 2x -6</m>.
+                    Thus, by the chain rule,
+                    <md>
+                        \frac{dy}{dx} = \frac{1}{x^2 - 6x +1}(2x - 6) = \frac{2x-6}{x^2 - 6x +1}.
+                    </md>
+                </p>
+            </solution>
+        </task>
+    </exercise>    
+    
+    <exercise>
+        <introduction>
+            <p>
+                Consider the parabola <m>y = 4x - x^2</m>.
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Find the slope of the tangent line to the parabola at the point <m>(1,3).</m>
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                Using the power rule, we have
+                <md>
+                    <mrow>\frac{dy}{dx} \amp = 4 - 2x. </mrow>
+                </md>
+                Hence, the slope at <m>x=1</m>, is
+                <md>
+                    \left.\frac{dy}{dx}\right|_{x=1} = 4 - 2(1) = 2.
+                </md>
+                
+                </p>
+            </solution>
+        </task>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Find the equation of the tangent line to the parabola at the point <m>(1,3).</m>
+                </p>
+            </statement>
+
+            <solution>
+            <p>
+                The equation of a line through a point <m>(x_0,y_0)</m> with slope <m>m</m> is
+                <md>
+                    y = m(x-x_0) + y_0.
+                </md>
+                Here, we want a line through <m>(1,3)</m> (from the question), with slope <m>m=2</m> (from part (a)).
+                Hence the equation of tangent line through <m>(1,3)</m> is
+                <md>
+                    y = 2(x-1) + 3,
+                </md>
+                Or
+                <md>
+                    y = 2x + 1.
+                </md>
+            </p>
+        </solution>
+        </task>
+
+    </exercise>
+  </page>
+
+  <page>
+    <exercise workspace="2in">
+        <statement>
+            <p>
+                Find the absolute maximum and absolute minimum of the function 
+                <md>
+                    f(x) = 12 + 4x - x^2
+                </md>
+                on the interval <m>0 \leq x \leq 5</m>.
+            </p>
+        </statement>
+
+        <solution>
+            <p>
+                The absolute maximum value and absolute minimum value will occur at either a critical number, or at an end point for the interval.
+            </p>
+            <p>
+                To find the critical numbers for <m>f</m> we calculate <m>f'(x)</m> and solve <m>f'(x)=0.</m>
+                <md>
+                    f'(x) = 4 - 2x.
+                </md>
+                Thus <m>f'(x) = 0</m> when <m>x = 2.</m>
+            </p>
+            <p>
+                The absolute maximum and minimum values thus occur at <m>x=0</m>, <m>x=2</m>, or <m>x = 5.</m>
+                Calculating we get
+                <md>
+                    <mrow>f(0) \amp= 12, </mrow>
+                    <mrow>f(2) \amp= 12 + 4(2) -2^2 = 16, </mrow>
+                    <mrow>f(5) \amp= 12 + 4(5) - 5^2 = 12 - 5 = 7. </mrow>
+                </md>
+            </p>
+            <p>
+                Hence, for the function <m>f(x)</m> on the inverval <m>[0,5]</m>, it has an
+                <md>
+                    <mrow>\text{absolute maximum of } \amp 12 \text{ (when }x=2), </mrow>
+                    <mrow>\text{absolute minimum of } \amp 7 \text{ (when }x=5). </mrow>
+                </md>
+            </p>
+        </solution>
+    </exercise>
+
+    <exercise workspace="3in">
+        <statement>
+            <p>
+                Use calculus to find the dimensions of a rectangle with perimeter  100m whose area is as large as possible.
+            </p>
+        </statement>
+
+        <solution>
+            <p>
+            <image width="40%">
+                <sageplot label="midterm3_area">
+                    P = [(0,0),(2,0),(2,1),(0,1),(0,0)]
+                    T = text(r'$x$',(-1/20,1/2)) + text(r'$y$',(1,-1/20)) 
+                    L1 = line(P, axes=False)
+                    L1 + T
+                </sageplot>
+            </image>
+            </p>
+            <p>
+                Let the the sides of the rectangle have sides of length <m>x</m> and <m>y</m>; let <m>P</m> be the perimeter of the rectangle; and let <m>A</m> be the area.
+                We are told <m>P = 100</m>, thus
+                <md>
+                    <mrow>2x + 2y \amp=100, \text{ and so}</mrow>
+                    <mrow>y \amp= 50 - x.</mrow>
+                </md>
+            </p>
+            <p>
+                We want to maximize the area <m>A</m>, where <m>A = xy.</m> 
+                Substituting <m>y = 50-x</m>, into <m>A</m> we have
+                <md>
+                    A = x(50-x) = 50x - x^2.
+                </md>
+                To maximize <m>A</m>, we find its critical numbers:
+                <md>
+                    \frac{dA}{dx}= 50  - 2x.
+                </md>
+                Setting <m>\frac{dA}{dx} = 0</m> gives <m>x = 25.</m>
+                Note that <m>A</m> has a maximum value (not a minimum) at <m>x=25</m>.
+                This can be seen in a number of ways:
+                <ul>
+                    <li>
+                        The first derivative test: <m>\frac{dA}{dx} \gt 0 </m> when <m>x\lt 25</m> and <m>\frac{dA}{dx}\lt 0 </m> when <m>x \gt 25</m>, hence <m>A</m> has a maximum at <m>x = 25</m>;
+                    </li>
+                    <li>
+                        The second derivative test: <m>\frac{d^2A}{dx^2} = -2 \lt 0</m>, hence <m>A</m> has a maximum at <m>x=25</m>; or
+                    </li>
+                    <li>
+                        <m>A</m> is a quadratic with a negative coefficient of <m>x^2</m>, thus the graph of <m>A</m> is a <m>\bigcap</m>-shape with a maximum, but no minimum.
+                    </li>
+                </ul>
+            </p>
+            <p>
+                When <m>x = 25</m>, <m>y = 50 - 25 = 25.</m>
+                Thus, the dimensions of the rectangle with largest area is the square with sides <m>25</m>m. (The maximum area is thus <m>A = 25^2 = 625</m>m<m>^2</m>.)
+            </p>
+
+
+        </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise>
+        <introduction>
+            <p>
+                Let <m>f(x)</m> be the function
+                <md>
+                    f(x) = 2x^3 + 3x^2 -36x.
+                </md>
+            </p>
+        </introduction>
+        <task workspace="2in">
+            <statement>
+                <p>
+                    Find the intervals on which <m>f</m> is increasing or decreasing.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    To find the intervals where <m>f</m> is increasing and decreasing, we find where <m>f'</m> is positive and negative (respectively).
+                    <md>
+                        f'(x) = 6x^2 + 6x - 36 = 6(x^2 +x - 6).
+                    </md>
+                    To find where <m>f'(x)</m> is positive and negative, we find where <m>f'(x) = 0</m>. That is, we find the critical numbers of <m>f</m>.
+                </p>
+                <p>
+                    If <m>f'(x) = 0</m>, then <m>x^2+x-6 = 0</m>. Thus, using the quadratic formula, 
+                    <md>
+                        x = \frac{-1 \pm \sqrt{1 - 4(1)(-6)}}{2} = \frac{-1 \pm 5}{2}.
+                    </md>
+                    Thus, the critical numbers are <m>x = -3</m> and <m>x = 2.</m>
+                    Hence,
+                    <md>
+                        f'(x) = 6(x+3)(x-2).
+                    </md>
+                    Thus <m>f'(x) \gt 0</m> when <m>x \lt -3</m> or <m>x \gt 2</m>; and <m>f'(x)\lt 0</m> when <m>-3 \lt x \lt 2.</m> 
+                </p>
+                <p>
+                    It follows that <m>f</m> is increasing on the intervals <m>(-\infty,-3)</m> and <m>(2,\infty)</m>; and <m>f</m> is decreasing on the interval <m>(-3,2).</m>
+                </p>
+        
+            </solution>
+        </task>
+        <task workspace="2in">
+            <statement>
+                <p>
+                    Find the local maximum and local minimum values for <m>f</m>.
+                </p>
+            </statement>
+
+            <solution>
+                <p>
+                    Local maxes and mins occur at the critical numbers for <m>f</m>, which we already found in part (a).
+                </p>
+                <p>
+                    By the first derivative test <m>f</m> has a local max at <m>x = -3</m>, of
+                    <md>
+                        <mrow>f(-3) \amp= 2(-3)^3 + 3(-3)^2 - 36(-3) </mrow>
+                        <mrow> \amp= -2(27) + 27 + 4(27) =3 (27) = 81.</mrow>
+                    </md>
+                    By the first derivative test <m>f</m> has a local min at <m>x = 2</m>, of
+                    <md>
+                        f(2)= 2(2)^3 + 3(2)^2 - 36(2) = 28 - 72 = -44.
+                    </md>
+                </p>
+            </solution>
+        </task>
+
+        <task workspace="2in">
+            <statement>
+                <p>
+                    Find the intervals of concavity for <m>f</m>. That is, on which intervals is <m>f</m> concave up, and on which intervals is <m>f</m> concave down?
+                    Find the inflection points for <m>f</m>.
+                </p>
+            </statement>
+            <solution>
+            <p>
+                To find the intervals of concavity we need to find where <m>f''(x) \lt 0</m> and <m>f''(x) \gt 0.</m>
+            </p>
+            <p>
+                <md>
+                    f''(x) = 12x + 6,
+                </md>
+                and thus <m>f''(x) = 0</m> when <m>x = -1/2.</m>
+            </p>
+            <p>
+                When <m> x \lt -1/2</m>, <m>f''(x) \lt 0</m>. Thus <m>f</m> is concave down on the interval <m>(-\infty,-1/2)</m>.
+                When <m> x \gt -1/2</m>, <m>f''(x) \gt 0</m>. Thus <m>f</m> is concave up on the interval <m>(-1/2,\infty)</m>.
+                The concavity changes at <m>x=-1/2</m>. Thus <m>x=-1/2</m> is an inflection point.
+            </p>
+        </solution>
+        </task>
+
+        
+    </exercise>
+  </page>
+
+
+    <page>
+    <exercise>
+        <statement>
+            <p>
+                On the axes below, sketch a function <m>f(x)</m> which satisfies the following conditions.
+            </p>
+            <sidebyside widths="50% 50%" margins="auto" valign="top">
+            <p>
+                <ul>
+                    <li>
+                        The domain of <m>f</m> is <m>(-\infty,2) \cup (2,\infty)</m>;
+                    </li>
+                    <li>
+                        <m>f</m> is not continuous at <m>x=-1</m> or <m>x=2</m>, <m>f</m> is continuous at all other values of <m>x</m>;
+                    </li>
+
+                    <li>
+                        <m>\lim_{x \rightarrow 2^{-}}f(x)=\infty</m>
+                    </li>
+                    <li>
+                        <m>\lim_{x \rightarrow 2^{+}}f(x)=-\infty</m>
+                    </li>
+                    <li>
+                        <p>
+                            <m>f</m> is concave up on the intervals <m>(-\infty,-1)</m> and <m>(-1,2)</m>
+                        </p>
+                    </li>
+
+                </ul>
+                </p>
+                <p>
+                <ul>
+                    <li>
+                        <m>f(-1)=1</m>
+                    </li>
+                    
+                    <li>
+                        <m>\lim_{x \rightarrow -1^{+}}f(x)=2</m>
+                    </li>
+                    <li>
+                        <m>\lim_{x \rightarrow -1^{-}}f(x)=4</m>
+                    </li>
+                    <li>
+                        <m>\lim_{x \rightarrow \infty}f(x)=-\infty</m>
+                    </li>
+                    <li>
+                        <m>\lim_{x \rightarrow -\infty}f(x)=3</m>
+                    </li>
+                    <li>
+                        <p>
+                            <m>f</m> is concave down on the interval <m>(2,\infty).</m>
+                        </p>
+                    </li>
+                </ul>
+                </p>
+                
+            </sidebyside>
+                        <p>
+                <image>
+                    <sageplot label="midterm3">
+                        a = plot([])
+                        a.set_axes_range(-7,7,-7,7)
+                        a
+                    </sageplot>
+                </image>
+            </p>
+        </statement>
+
+        <solution>
+            <p>
+                There is no one right answer to this question.
+                The following is an example of a correct answer.
+            </p>
+            <p>
+                <image>
+                    <sageplot label="midterm3_sol3">
+                        rad = 0.05
+                        disp= 0.02
+                        f(x) = ((2)*3^(1/3))/((abs(x-2))^(1/3))
+                        h(x) = -x^3/((x-2))+30
+                        g(x) = (3*x^2+1)/x^2
+                        a = plot(f, (-1+rad,2)) + plot(g,(-7,-1-rad)) + plot(h,(2,7))
+
+                        pt1 = circle((-1,4), rad, fill=False)
+                        pt2 = circle((-1,2), rad, fill=False)
+                        pt3 = circle((-1,1), rad, fill=True)
+
+                        L = line([(2,-8),(2,8)], linestyle="--", color="green")
+
+                        a = a + pt1 + pt2 + pt3 + L
+                        a.set_axes_range(-7,7,-7,7)
+                        a
+                    </sageplot>
+                </image>
+            </p>
+        </solution>
+
+    </exercise>
+  </page>
+</worksheet>
