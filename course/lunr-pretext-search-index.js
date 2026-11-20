@@ -532,6 +532,42 @@ var ptx_lunr_docs = [
   "body": "  A stone was dropped off a cliff and hit the ground with a speed of 91 m\/s. What is the height of the cliff?   "
 },
 {
+  "id": "ch--14",
+  "level": "1",
+  "url": "ch--14.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Recitation 13",
+  "body": " Recitation 13    Instructions: Clearly write first and last names of each member on the top of the pages. You must use calculus and show all details clearly. No credit for just guessing values.       Estimate the area under the graph of from to using three approximating rectangles and right endpoints (right Riemann sums). (Get an exact answer in symbols first, and then get a decimal approximation, to two decimal places.) Sketch the graph and the rectangles. Is your estimate an underestimate or an overestimate?      Repeat part (a) using left endpoints.          Estimate the area under the graph of from to using four approximating rectangles and right endpoints (right Riemann sums). (Get an exact answer in symbols first, and then get a decimal approximation, to two decimal places.) Sketch the graph and the rectangles. Is your estimate an underestimate or an overestimate?      Repeat part (a) using left endpoints.       Estimate the area under the graph of from to using three approximating rectangles and midpoints. Sketch the graph and the rectangles.     "
+},
+{
+  "id": "ch--14-3-1",
+  "level": "2",
+  "url": "ch--14.html#ch--14-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "   Estimate the area under the graph of from to using three approximating rectangles and right endpoints (right Riemann sums). (Get an exact answer in symbols first, and then get a decimal approximation, to two decimal places.) Sketch the graph and the rectangles. Is your estimate an underestimate or an overestimate?      Repeat part (a) using left endpoints.    "
+},
+{
+  "id": "ch--14-4-1",
+  "level": "2",
+  "url": "ch--14.html#ch--14-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "   Estimate the area under the graph of from to using four approximating rectangles and right endpoints (right Riemann sums). (Get an exact answer in symbols first, and then get a decimal approximation, to two decimal places.) Sketch the graph and the rectangles. Is your estimate an underestimate or an overestimate?      Repeat part (a) using left endpoints.    "
+},
+{
+  "id": "ch--14-4-2",
+  "level": "2",
+  "url": "ch--14.html#ch--14-4-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Estimate the area under the graph of from to using three approximating rectangles and midpoints. Sketch the graph and the rectangles.   "
+},
+{
   "id": "root-1-2-5-2",
   "level": "1",
   "url": "root-1-2-5-2.html",
@@ -962,6 +998,87 @@ var ptx_lunr_docs = [
   "number": "8",
   "title": "",
   "body": "  On the axes below, sketch a function which satisfies the following conditions.     The domain of is ;   is not continuous at or , is continuous at all other values of ;                                     There is no one right answer to this question. The following is an example of a correct answer. The vertical and horizontal asymptotes are illustrated with dotted lines; the function is is graphed in blue.        "
+},
+{
+  "id": "root-1-2-6-4",
+  "level": "1",
+  "url": "root-1-2-6-4.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Midterm 3",
+  "body": " Midterm 3    Clearly write first and last names of each member on the top of this page.  This is a closed book exam.  No notes or books allowed;  No calculators or electronics allowed.  Show your work throughout.  If a limit does not exist in a limit question, write DNE . Note that and can be possible answers to limit questions.    \/ 6  \/ 4  \/ 6  \/ 4  \/ 4  \/ 6  \/ 8  \/ 5         Calculate the following limits.          Note that is not defined at , so we cannot simply plug in . Note that . Thus, if , Hence,     Since and , we can also answer this question using L'Hospital's rule. Proceeding, we have            Note for all . Multiplying across by (which is never negative), we have Since , it follows by the Squeeze theorem that            Note and , so this is an indeterminate form. We can thus apply L'Hospital's rule.     An alternative solution is to note that and . Thus, Hence        The radius of a sphere is increasing at a rate of 4 mm\/s. How fast is the volume increasing when the diameter is 10 mm?  Recall, the volume of a sphere of radius is given by mm .    The rate of change of the volume with respect to time is We are told that . Thus When the diameter is mm, the radius . Hence, when the diameter is , the rate of change of the volume is         Give the derivative of the each of the following.          To find the derivative, we will use the chain rule.            We can rewrite as Thus     We can also answer this question using the product rule.            Note that, , and . Thus, by the chain rule,        Consider the parabola .     Find the slope of the tangent line to the parabola at the point     Using the power rule, we have Hence, the slope at , is       Find the equation of the tangent line to the parabola at the point     The equation of a line through a point with slope is Here, we want a line through (from the question), with slope (from part (a)). Hence the equation of tangent line through is Or          Find the absolute maximum and absolute minimum of the function on the interval .    The absolute maximum value and absolute minimum value will occur at either a critical number, or at an end point for the interval.  To find the critical numbers for we calculate and solve  Thus when   The absolute maximum and minimum values thus occur at , , or Calculating we get   Hence, for the function on the inverval , it has an       Use calculus to find the dimensions of a rectangle with perimeter 100m whose area is as large as possible.         Let the the sides of the rectangle have sides of length and ; let be the perimeter of the rectangle; and let be the area. We are told , thus   We want to maximize the area , where Substituting , into we have To maximize , we find its critical numbers: Setting gives Note that has a maximum value (not a minimum) at . This can be seen in a number of ways:  The first derivative test: when and when , hence has a maximum at ;  The second derivative test: , hence has a maximum at ; or   is a quadratic with a negative coefficient of , thus the graph of is a -shape with a maximum, but no minimum.    When , Thus, the dimensions of the rectangle with largest area is the square with sides m. (The maximum area is thus m .)        Let be the function      Find the intervals on which is increasing or decreasing.    To find the intervals where is increasing and decreasing, we find where is positive and negative (respectively). To find where is positive and negative, we find where . That is, we find the critical numbers of .  If , then . Thus, using the quadratic formula, Thus, the critical numbers are and Hence, Thus when or ; and when   It follows that is increasing on the intervals and ; and is decreasing on the interval       Find the local maximum and local minimum values for .    Local maxes and mins occur at the critical numbers for , which we already found in part (a).  By the first derivative test has a local max at , of By the first derivative test has a local min at , of       Find the intervals of concavity for . That is, on which intervals is concave up, and on which intervals is concave down? Find the inflection points for .    To find the intervals of concavity we need to find where and    and thus when   When , . Thus is concave down on the interval . When , . Thus is concave up on the interval . The concavity changes at . Thus is an inflection point.         On the axes below, sketch a function which satisfies the following conditions.     The domain of is ;   is not continuous at or , is continuous at all other values of ;          is concave up on the intervals and                         is concave down on the interval              There is no one right answer to this question. The following is an example of a correct answer.          "
+},
+{
+  "id": "root-1-2-6-4-4-1",
+  "level": "2",
+  "url": "root-1-2-6-4.html#root-1-2-6-4-4-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Calculate the following limits.          Note that is not defined at , so we cannot simply plug in . Note that . Thus, if , Hence,     Since and , we can also answer this question using L'Hospital's rule. Proceeding, we have            Note for all . Multiplying across by (which is never negative), we have Since , it follows by the Squeeze theorem that            Note and , so this is an indeterminate form. We can thus apply L'Hospital's rule.     An alternative solution is to note that and . Thus, Hence     "
+},
+{
+  "id": "root-1-2-6-4-4-2",
+  "level": "2",
+  "url": "root-1-2-6-4.html#root-1-2-6-4-4-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The radius of a sphere is increasing at a rate of 4 mm\/s. How fast is the volume increasing when the diameter is 10 mm?  Recall, the volume of a sphere of radius is given by mm .    The rate of change of the volume with respect to time is We are told that . Thus When the diameter is mm, the radius . Hence, when the diameter is , the rate of change of the volume is    "
+},
+{
+  "id": "root-1-2-6-4-5-1",
+  "level": "2",
+  "url": "root-1-2-6-4.html#root-1-2-6-4-5-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Give the derivative of the each of the following.          To find the derivative, we will use the chain rule.            We can rewrite as Thus     We can also answer this question using the product rule.            Note that, , and . Thus, by the chain rule,     "
+},
+{
+  "id": "root-1-2-6-4-5-2",
+  "level": "2",
+  "url": "root-1-2-6-4.html#root-1-2-6-4-5-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Consider the parabola .     Find the slope of the tangent line to the parabola at the point     Using the power rule, we have Hence, the slope at , is       Find the equation of the tangent line to the parabola at the point     The equation of a line through a point with slope is Here, we want a line through (from the question), with slope (from part (a)). Hence the equation of tangent line through is Or     "
+},
+{
+  "id": "root-1-2-6-4-6-1",
+  "level": "2",
+  "url": "root-1-2-6-4.html#root-1-2-6-4-6-1",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Find the absolute maximum and absolute minimum of the function on the interval .    The absolute maximum value and absolute minimum value will occur at either a critical number, or at an end point for the interval.  To find the critical numbers for we calculate and solve  Thus when   The absolute maximum and minimum values thus occur at , , or Calculating we get   Hence, for the function on the inverval , it has an    "
+},
+{
+  "id": "root-1-2-6-4-6-2",
+  "level": "2",
+  "url": "root-1-2-6-4.html#root-1-2-6-4-6-2",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Use calculus to find the dimensions of a rectangle with perimeter 100m whose area is as large as possible.         Let the the sides of the rectangle have sides of length and ; let be the perimeter of the rectangle; and let be the area. We are told , thus   We want to maximize the area , where Substituting , into we have To maximize , we find its critical numbers: Setting gives Note that has a maximum value (not a minimum) at . This can be seen in a number of ways:  The first derivative test: when and when , hence has a maximum at ;  The second derivative test: , hence has a maximum at ; or   is a quadratic with a negative coefficient of , thus the graph of is a -shape with a maximum, but no minimum.    When , Thus, the dimensions of the rectangle with largest area is the square with sides m. (The maximum area is thus m .)   "
+},
+{
+  "id": "root-1-2-6-4-7-1",
+  "level": "2",
+  "url": "root-1-2-6-4.html#root-1-2-6-4-7-1",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  Let be the function      Find the intervals on which is increasing or decreasing.    To find the intervals where is increasing and decreasing, we find where is positive and negative (respectively). To find where is positive and negative, we find where . That is, we find the critical numbers of .  If , then . Thus, using the quadratic formula, Thus, the critical numbers are and Hence, Thus when or ; and when   It follows that is increasing on the intervals and ; and is decreasing on the interval       Find the local maximum and local minimum values for .    Local maxes and mins occur at the critical numbers for , which we already found in part (a).  By the first derivative test has a local max at , of By the first derivative test has a local min at , of       Find the intervals of concavity for . That is, on which intervals is concave up, and on which intervals is concave down? Find the inflection points for .    To find the intervals of concavity we need to find where and    and thus when   When , . Thus is concave down on the interval . When , . Thus is concave up on the interval . The concavity changes at . Thus is an inflection point.    "
+},
+{
+  "id": "root-1-2-6-4-8-1",
+  "level": "2",
+  "url": "root-1-2-6-4.html#root-1-2-6-4-8-1",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  On the axes below, sketch a function which satisfies the following conditions.     The domain of is ;   is not continuous at or , is continuous at all other values of ;          is concave up on the intervals and                         is concave down on the interval              There is no one right answer to this question. The following is an example of a correct answer.        "
 }
 ]
 
