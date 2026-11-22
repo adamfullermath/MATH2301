@@ -838,6 +838,33 @@ var ptx_lunr_docs = [
   "body": "  If 1200 cm of material is available to make a box with a square base and an open top, find the largest possible volume of the box.       Let be the length an edge of the base of the box, and let be the height of the box. The volume of the box is then The surface area of the box is given by We are told that there is 1200 cm of cardboard. Hence Solving for we get Subbing this value for in we get   To find the maximum volume we find the critical numbers for . First we differentiate: and then set That is, we set and so Thus (Note that can not have a negative value).  To find the -value we sub into the equation , which gives Hence . Thus the maximum volume is    "
 },
 {
+  "id": "root-1-2-5-9",
+  "level": "1",
+  "url": "root-1-2-5-9.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 8",
+  "body": " Quiz 8    Answer all questions. Show your work. Clearly write your first and last name on the top of the page.              By reading values from the given graph of , use the left Riemann sum with four rectangles to estimated the area under the curve with between 2 and 6.         The width of each rectangle is The left Riemann sum is thus This is the sum of the area of the red rectangles shown above.      By reading values from the given graph of , use the right Riemann sum with four rectangles to estimated the area under the curve with between 2 and 6.         The width of each rectangle is The right Riemann sum is thus This is the sum of the area of the red rectangles shown above.                 By reading values from the given graph of , use the left Riemann sum with three rectangles to estimated .         The width of each rectangle is The left Riemann sum is thus This is the sum of the area of the red rectangles shown above (with rectangles below the -axis counting negatively to the sum).      By reading values from the given graph of , use the midpoint Riemann sum with three rectangles to estimated .         The width of each rectangle is and the partition of is The midpoints are thus and . The midpoint Riemann sum is thus These estimates for and are just from looking at the graph, and are not the exact values. In reality, the function , and the values are and . Using these values the midpoint Riemann sum is .    This is the sum of the area of the red rectangles shown above (with rectangles below the -axis counting negatively to the sum).      "
+},
+{
+  "id": "root-1-2-5-9-3-1",
+  "level": "2",
+  "url": "root-1-2-5-9.html#root-1-2-5-9-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "          By reading values from the given graph of , use the left Riemann sum with four rectangles to estimated the area under the curve with between 2 and 6.         The width of each rectangle is The left Riemann sum is thus This is the sum of the area of the red rectangles shown above.      By reading values from the given graph of , use the right Riemann sum with four rectangles to estimated the area under the curve with between 2 and 6.         The width of each rectangle is The right Riemann sum is thus This is the sum of the area of the red rectangles shown above.    "
+},
+{
+  "id": "root-1-2-5-9-4-1",
+  "level": "2",
+  "url": "root-1-2-5-9.html#root-1-2-5-9-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "          By reading values from the given graph of , use the left Riemann sum with three rectangles to estimated .         The width of each rectangle is The left Riemann sum is thus This is the sum of the area of the red rectangles shown above (with rectangles below the -axis counting negatively to the sum).      By reading values from the given graph of , use the midpoint Riemann sum with three rectangles to estimated .         The width of each rectangle is and the partition of is The midpoints are thus and . The midpoint Riemann sum is thus These estimates for and are just from looking at the graph, and are not the exact values. In reality, the function , and the values are and . Using these values the midpoint Riemann sum is .    This is the sum of the area of the red rectangles shown above (with rectangles below the -axis counting negatively to the sum).    "
+},
+{
   "id": "root-1-2-6-2",
   "level": "1",
   "url": "root-1-2-6-2.html",
