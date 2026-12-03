@@ -568,6 +568,69 @@ var ptx_lunr_docs = [
   "body": "  Estimate the area under the graph of from to using three approximating rectangles and midpoints. Sketch the graph and the rectangles.   "
 },
 {
+  "id": "ch--15",
+  "level": "1",
+  "url": "ch--15.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Recitation 14",
+  "body": " Recitation 14    Instructions: Clearly write first and last names of each member on the top of the pages. You must use calculus and show all details clearly. No credit for just guessing values.      Use the Evaluation Theorem to calculate the following integrals.                           Use the Fundamental Theorem of Calculus (Part I) to answer the following.     If , find       If , find          An object moves along a line with velocity where is the time in seconds and is the velocity at time , in meters per second.     Find the displacement of the object during the time interval, by integrating the velocity function (using the Evaluation Theorem). Give an exact answer, with correct units.      Find the distance traveled by the object during the time interval, by integrating the speed function (using the Evaluation Theorem). Give an exact answer, with correct units. (Remember that the speed function is the absolute value of the velocity function.)      Illustrate your result for (a) using a graph of the velocity . Re-compute the displacement that you computed in part (a) by using geometry.      Illustrate your result for (b) using a graph of the speed . Re-compute the distance that you computed in part (b) by using geometry.      "
+},
+{
+  "id": "ch--15-3-1",
+  "level": "2",
+  "url": "ch--15.html#ch--15-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Use the Evaluation Theorem to calculate the following integrals.                        "
+},
+{
+  "id": "ch--15-3-2",
+  "level": "2",
+  "url": "ch--15.html#ch--15-3-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Use the Fundamental Theorem of Calculus (Part I) to answer the following.     If , find       If , find     "
+},
+{
+  "id": "ch--15-4-1",
+  "level": "2",
+  "url": "ch--15.html#ch--15-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  An object moves along a line with velocity where is the time in seconds and is the velocity at time , in meters per second.     Find the displacement of the object during the time interval, by integrating the velocity function (using the Evaluation Theorem). Give an exact answer, with correct units.      Find the distance traveled by the object during the time interval, by integrating the speed function (using the Evaluation Theorem). Give an exact answer, with correct units. (Remember that the speed function is the absolute value of the velocity function.)      Illustrate your result for (a) using a graph of the velocity . Re-compute the displacement that you computed in part (a) by using geometry.      Illustrate your result for (b) using a graph of the speed . Re-compute the distance that you computed in part (b) by using geometry.    "
+},
+{
+  "id": "ch--16",
+  "level": "1",
+  "url": "ch--16.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Recitation 15",
+  "body": " Recitation 15    Instructions: Clearly write first and last names of each member on the top of the pages. You must use calculus and show all details clearly. No credit for just guessing values.      Evaluate the following integrals. (Simplify the integrand when possible).                       HINT: The integrand is piecewise defined. Break the integral into two integrals depending on where and where .         An object moves along a line with velocity where is the time in seconds and is the velocity at time , in meters per second.     Find the displacement of the object during the time interval, by integrating the velocity function. Give an exact answer, with correct units.      Illustrate your result for (a) using a graph of the velocity       Find the distance traveled by the object during the time interval, by integrating the speed function. (Recall that the speed function is the absolute value of the velocity).      "
+},
+{
+  "id": "ch--16-3-1",
+  "level": "2",
+  "url": "ch--16.html#ch--16-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Evaluate the following integrals. (Simplify the integrand when possible).                       HINT: The integrand is piecewise defined. Break the integral into two integrals depending on where and where .    "
+},
+{
+  "id": "ch--16-4-1",
+  "level": "2",
+  "url": "ch--16.html#ch--16-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  An object moves along a line with velocity where is the time in seconds and is the velocity at time , in meters per second.     Find the displacement of the object during the time interval, by integrating the velocity function. Give an exact answer, with correct units.      Illustrate your result for (a) using a graph of the velocity       Find the distance traveled by the object during the time interval, by integrating the speed function. (Recall that the speed function is the absolute value of the velocity).    "
+},
+{
   "id": "root-1-2-5-2",
   "level": "1",
   "url": "root-1-2-5-2.html",
@@ -863,6 +926,33 @@ var ptx_lunr_docs = [
   "number": "2",
   "title": "",
   "body": "          By reading values from the given graph of , use the left Riemann sum with three rectangles to estimated .         The width of each rectangle is The left Riemann sum is thus This is the sum of the area of the red rectangles shown above (with rectangles below the -axis counting negatively to the sum).      By reading values from the given graph of , use the midpoint Riemann sum with three rectangles to estimated .         The width of each rectangle is and the partition of is The midpoints are thus and . The midpoint Riemann sum is thus These estimates for and are just from looking at the graph, and are not the exact values. In reality, the function , and the values are and . Using these values the midpoint Riemann sum is .    This is the sum of the area of the red rectangles shown above (with rectangles below the -axis counting negatively to the sum).    "
+},
+{
+  "id": "root-1-2-5-10",
+  "level": "1",
+  "url": "root-1-2-5-10.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 9",
+  "body": " Quiz 9    Answer all questions. Show your work. Clearly write your first and last name on the top of the page.      Evaluate the following definite integrals.                                Evaluate the following indefinite integrals.                      Note that Hence       "
+},
+{
+  "id": "root-1-2-5-10-3-1",
+  "level": "2",
+  "url": "root-1-2-5-10.html#root-1-2-5-10-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Evaluate the following definite integrals.                           "
+},
+{
+  "id": "root-1-2-5-10-4-1",
+  "level": "2",
+  "url": "root-1-2-5-10.html#root-1-2-5-10-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Evaluate the following indefinite integrals.                      Note that Hence     "
 },
 {
   "id": "root-1-2-6-2",
