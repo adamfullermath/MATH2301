@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet>
+  <title>Recitation 15</title>
+
+  <introduction>
+    <p>
+      <alert>Instructions: Clearly write first and last names of each member on the top of the pages.</alert>
+      You must use calculus and show all details clearly. No credit for just guessing values.
+    </p>
+
+  </introduction>
+
+  <page>
+    <exercise>
+        <introduction>
+            <p>
+                Evaluate the following integrals. (Simplify the integrand when possible).
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    <m>\int_0^{\pi/3} \left(\frac{\sin \theta + \sin \theta \tan^2 \theta}{\sec^2 \theta} \right)\, d\theta</m>
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    <m>\int_0^1 x(\sqrt[3]{x} + \sqrt[4]{x})\,dx.</m>
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    <m>\int_{-1}^2 (x -2|x|)\, dx.</m>
+                </p>
+                <p>
+                    <alert>HINT:</alert> The integrand is piecewise defined. Break the integral into two integrals depending on where <m>|x| = x</m> and where <m>|x| = -x</m>.
+                </p>
+
+            
+            </statement>
+        </task>
+    </exercise>
+  </page>
+  <page>
+    <exercise>
+        <introduction>
+            <p>
+                 An object moves along a line with velocity
+                 <md>
+                    v(t) = t^2 - 2t -3 \text{ for } 0 \leq t \leq 6
+                 </md>
+                 where <m>t</m> is the time in seconds and <m>v(t)</m> is the velocity at time <m>t</m>, in meters per second.
+            </p>
+        </introduction>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Find the <em>displacement</em> of the object during the time interval, by integrating the velocity function. Give an exact answer, with correct units.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Illustrate your result for (a) using a graph of the velocity <m>v(t)</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Find the distance traveled by the object during the time interval, by integrating the <em>speed</em> function. (Recall that the speed function is the absolute value of the velocity).
+                </p>
+            </statement>
+        </task>
+    </exercise>
+  </page>
+</worksheet>

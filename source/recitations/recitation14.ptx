@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet>
+  <title>Recitation 14</title>
+
+  <introduction>
+    <p>
+      <alert>Instructions: Clearly write first and last names of each member on the top of the pages.</alert>
+      You must use calculus and show all details clearly. No credit for just guessing values.
+    </p>
+
+  </introduction>
+
+  <page>
+    <exercise>
+        <introduction>
+            <p>
+                Use the Evaluation Theorem to calculate the following integrals.
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    <m>\int_{-2}^0\left(\frac{1}{2}t^4 + \frac{1}{4}t^3 -t \right)\,dt</m>
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    <m>\int_1^2 \left(\frac{x}{2} - \frac{2}{x}\right)\, dx</m>
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    <m>\int_0^\pi (5e^x + 3\sin(x))\,dx</m>
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <exercise>
+        <introduction>
+            <p>
+                Use the Fundamental Theorem of Calculus (Part I) to answer the following.
+            </p>
+        </introduction>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    If <m>g(x) = \int_3^x e^{t^2-t}\,dt</m>, find <m>g'(x).</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    If <m>g(x) = \int_0^x \sqrt{1+\sqrt{t}}\,dt</m>, find <m>g'(x).</m>
+                </p>
+            </statement>
+        </task>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise>
+        <introduction>
+            <p>
+                An object moves along a line with velocity
+                <md>
+                    v(t) = 3t -5 \text{ for } 0 \leq t\leq 3,
+                </md>
+                where <m>t</m> is the time in seconds and <m>v(t)</m> is the velocity at time <m>t</m>, in meters per second.
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Find the <em>displacement</em> of the object during the time interval, by integrating the velocity function (using the Evaluation Theorem). Give an exact answer, with correct units.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Find the <em>distance</em> traveled by the object during the time interval, by integrating the speed function (using the Evaluation Theorem). Give an exact answer, with correct units.
+                    (Remember that the speed function is the absolute value of the velocity function.)
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="2in">
+            <statement>
+                <p>
+                    Illustrate your result for (a) using a graph of the velocity <m>v(t)</m>. Re-compute the displacement that you computed in part (a) by using geometry.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="2in">
+            <statement>
+                <p>
+                    Illustrate your result for (b) using a graph of the speed <m>|v(t)|</m>. Re-compute the distance that you computed in part (b) by using geometry.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+  </page>
+</worksheet>
